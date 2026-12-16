@@ -1,0 +1,23 @@
+# Compiled binaries and object files
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dll
+
+# Debug/build output
+build/
+bin/
+Debug/
+Release/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
