@@ -9,7 +9,7 @@ int main(void)
         return 1;
     }
 
-    text[strcspn(text, "\\n")] = '\\0';
+    text[strcspn(text, "\n")] = '\0';
     size_t left = 0;
     size_t right = strlen(text);
 
